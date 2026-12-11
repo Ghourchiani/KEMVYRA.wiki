@@ -44,3 +44,7 @@ Out of scope for v1: TLS/PKI stacks, firmware, MQTT, IoT runtimes, HSMs, multi-r
 - [Security-and-Limitations](Security-and-Limitations) - read this before trusting it.
 - [Roadmap](Roadmap) and [FAQ](FAQ).
 - [Release v0.1.0](https://github.com/Ghourchiani/KEMVYRA/releases/tag/v0.1.0)
+
+---
+
+**Author and maintainer:** [Pouya Ghourchiani](https://ghourchiani.ir/) - [GitHub](https://github.com/Ghourchiani)
